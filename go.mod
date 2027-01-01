@@ -3,7 +3,7 @@ module xray-status
 go 1.26.0
 
 require (
-	github.com/go-telegram/bot v1.32.0
+	github.com/go-telegram/bot v1.33.0
 	github.com/lib/pq v1.12.3
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
